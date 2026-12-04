@@ -1,0 +1,5 @@
+# Downloaded programs and models stay on the USB, not in git
+opt/
+tmp/
+downloads/
+*.gguf
