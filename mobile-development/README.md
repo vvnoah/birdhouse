@@ -25,9 +25,13 @@ tmp/
 
 ## Start
 
-- Windows: double-click `bin\start.bat`
+Copy `bin/` to `Library/Public/bin` on the USB.
+
+- Windows: double-click `bin\fetch.bat` once, then `bin\start.bat`
+  - Git Bash is taken from `opt\windows\git`, or else `opt\portablegit`
+  - `HOME` is the USB, so set your git name and email once there
 - Linux: `bash bin/start.sh` (a USB stick with exFAT or NTFS has no Linux exec bits)
 
 ## Status
 
-Step 2 of 5: layout and README. Launchers and fetch scripts come next.
+Step 3 of 5: Windows launcher and fetch (llama.cpp). Not yet tested on Windows.
