@@ -30,8 +30,10 @@ Copy `bin/` to `Library/Public/bin` on the USB.
 - Windows: double-click `bin\fetch.bat` once, then `bin\start.bat`
   - Git Bash is taken from `opt\windows\git`, or else `opt\portablegit`
   - `HOME` is the USB, so set your git name and email once there
-- Linux: `bash bin/start.sh` (a USB stick with exFAT or NTFS has no Linux exec bits)
+- Linux: `bash bin/fetch.sh` once, then `bash bin/start.sh`
+  (a USB stick with exFAT or NTFS has no Linux exec bits, so run them through bash)
+  - Git and Python come from the system (on Arch: `sudo pacman -S git python`)
 
 ## Status
 
-Step 3 of 5: Windows launcher and fetch (llama.cpp). Not yet tested on Windows.
+Step 4 of 5: Linux launcher and fetch (llama.cpp). Windows and Linux not yet tested on a real PC.
