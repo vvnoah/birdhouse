@@ -3,7 +3,7 @@
 // On the published page your verdict goes to a small store Claude can read;
 // opened as a local file it stays in this browser.
 
-const FEEDBACK = 'birdhouse.feedback';   // local copy when there is no store
+const FEEDBACK = KEY + 'feedback';   // local copy when there is no store
 
 const feedback = document.querySelector('#feedback');
 const about = document.querySelector('#fb-about');

@@ -3,6 +3,10 @@
 **Current direction:** a local-first place to braindump and brainstorm. You are the bird, each
 thought is a twig, twigs that belong together make a nest. Smallest screen first.
 
+## 2026-12-05 — Stage preview at /birdhouse/stage/, with its own data
+One Pages site built by .github/workflows/pages.yml: main at /, stage at /stage/. Both share
+the vvnoah.github.io address, so stage stores under "birdhouse-stage." and never touches real twigs.
+
 ## 2026-12-05 — Twigs and nests
 A thought is a twig (you, the user, are the bird). Organising = putting twigs in a nest.
 A twig is in one nest or loose; no tags yet, simplest thing that works. Old "birds" become loose twigs.

@@ -18,7 +18,7 @@ const check = (what, good) => {
   out.append(line);
 };
 
-localStorage.clear();
+localStorage.clear();   // test server only (127.0.0.1), never the real site
 // Old data: one bird kept before the rename, which should become a loose twig.
 localStorage.setItem('birdhouse.birds', JSON.stringify([{ text: 'old bird', when: '2026-12-01T10:00:00Z' }]));
 
