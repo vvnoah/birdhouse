@@ -1,6 +1,7 @@
 # Birdhouse
 
 fcad's first fully local workbench. You are the bird, the app is the birdhouse,
+each thought is a twig you bring, and twigs that belong together make a nest.
 Smallest screen first: watch, then phone, tablet and laptop.
 
 ## Run it
