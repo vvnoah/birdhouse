@@ -70,7 +70,7 @@ body {
 }
 
 .screen--list { justify-content: flex-start; }
-.birds {
+.twigs {
   width: 100%;
   margin: 0;
   padding: 0;
@@ -80,8 +80,22 @@ body {
   gap: 0.5rem;
   text-align: start;
 }
-.bird { padding: 0.5em 0.75em; border-radius: 0.75rem; background: var(--clr-field); overflow-wrap: anywhere; }
-.bird time { display: block; font-size: 0.8em; color: var(--clr-text-muted); }
+/* A twig (or a nest) in a list is a button: tap it to place or open it. */
+.twig {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0.5em 0.75em;
+  border: 0;
+  border-radius: 0.75rem;
+  background: var(--clr-field);
+  color: var(--clr-text);
+  font: inherit;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.twig small { display: block; font-size: 0.8em; color: var(--clr-text-muted); }
+.twig--empty { background: none; color: var(--clr-text-muted); }
 
 /* Feedback: small, under every screen, never in the way. */
 .feedback-open {
@@ -107,6 +121,8 @@ body {
 /* Controls on the right. */
 .row { width: 100%; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.5rem; }
 .row--start { justify-content: flex-start; }
+.row--center { justify-content: center; }
+.row .thought { flex: 1 1 8rem; }   /* a field next to its button, e.g. new nest name */
 
 .button {
   min-height: 2.75rem;            /* big enough for a finger on a watch */
